@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type='text/xsl' href='_UpgradeReport_Files/UpgradeReport.xslt'?><UpgradeLog>
+<Properties><Property Name="Solution" Value="スリーエス">
+</Property><Property Name="ソリューション ファイル" Value="C:\システム開発\スリーエス\システム\スリーエス.sln">
+</Property><Property Name="ユーザー オプション ファイル" Value="C:\システム開発\スリーエス\システム\スリーエス.suo">
+</Property><Property Name="Date" Value="2015年11月19日">
+</Property><Property Name="Time" Value="22:47">
+</Property></Properties><Event ErrorLevel="0" Project="" Source="スリーエス.sln" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\スリーエス.sln としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="" Source="スリーエス.suo" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\スリーエス.suo としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="スリーエス.vbproj" Description="プロジェクト ファイルは正常に C:\システム開発\スリーエス\システム\Backup\スリーエス.vbproj としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="スリーエス.vbproj.user" Description="プロジェクト ユーザー ファイルは正常に C:\システム開発\スリーエス\システム\Backup\スリーエス.vbproj.user としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="Common.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\Common.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="db営業管理.designer.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\db営業管理.designer.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="db営業管理.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\db営業管理.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="db業務管理.Designer.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\db業務管理.Designer.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="db業務管理.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\db業務管理.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="db見積明細.designer.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\db見積明細.designer.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="db見積明細.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\db見積明細.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="db業務明細.Designer.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\db業務明細.Designer.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="db業務明細.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\db業務明細.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="db費用算出一覧表.designer.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\db費用算出一覧表.designer.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="db費用算出一覧表.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\db費用算出一覧表.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="内部資料年間業務計画表.Designer.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\内部資料年間業務計画表.Designer.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="内部資料年間業務計画表.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\内部資料年間業務計画表.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="営業プロジェクト管理表.Designer.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\営業プロジェクト管理表.Designer.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="営業プロジェクト管理表.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\営業プロジェクト管理表.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="総務年間業務計画表.Designer.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\総務年間業務計画表.Designer.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="総務年間業務計画表.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\総務年間業務計画表.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="db担当者.designer.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\db担当者.designer.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="db担当者.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\db担当者.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="db顧客.Designer.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\db顧客.Designer.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="db顧客.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\db顧客.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="業務日程表.Designer.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\業務日程表.Designer.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="業務日程表.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\業務日程表.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="営業見積.Designer.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\営業見積.Designer.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="営業見積.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\営業見積.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="営業登録新規.Designer.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\営業登録新規.Designer.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="営業登録新規.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\営業登録新規.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="業務詳細.Designer.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\業務詳細.Designer.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="業務詳細.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\業務詳細.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="総務請求書発行入金管理.Designer.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\総務請求書発行入金管理.Designer.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="総務請求書発行入金管理.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\総務請求書発行入金管理.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="総務支払.Designer.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\総務支払.Designer.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="総務支払.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\総務支払.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="dbスタッフ.Designer.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\dbスタッフ.Designer.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="dbスタッフ.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\dbスタッフ.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="My Project\AssemblyInfo.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\My Project\AssemblyInfo.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="My Project\Application.Designer.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\My Project\Application.Designer.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="My Project\Resources.Designer.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\My Project\Resources.Designer.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="My Project\Settings.Designer.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\My Project\Settings.Designer.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="初期画面.designer.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\初期画面.designer.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="初期画面.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\初期画面.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="営業登録.Designer.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\営業登録.Designer.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="営業登録.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\営業登録.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="営業受注.Designer.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\営業受注.Designer.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="営業受注.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\営業受注.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="業務発注.Designer.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\業務発注.Designer.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="業務発注.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\業務発注.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="費用支払管理.Designer.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\費用支払管理.Designer.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="費用支払管理.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\費用支払管理.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="費用支払表.Designer.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\費用支払表.Designer.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="費用支払表.vb" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\費用支払表.vb としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="My Project\Application.myapp" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\My Project\Application.myapp としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="My Project\Settings.settings" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\My Project\Settings.settings としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="事務処理システム.gif" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\事務処理システム.gif としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="ClassDiagram2.cd" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\ClassDiagram2.cd としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="ClassDiagram3.cd" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\ClassDiagram3.cd としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="sss.jpg" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\sss.jpg としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="SSS.ico" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\SSS.ico としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="db営業管理.resx" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\db営業管理.resx としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="db業務明細.resx" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\db業務明細.resx としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="db業務管理.resx" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\db業務管理.resx としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="db見積明細.resx" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\db見積明細.resx としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="db費用算出一覧表.resx" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\db費用算出一覧表.resx としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="内部資料年間業務計画表.resx" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\内部資料年間業務計画表.resx としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="営業プロジェクト管理表.resx" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\営業プロジェクト管理表.resx としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="総務年間業務計画表.resx" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\総務年間業務計画表.resx としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="dbスタッフ.resx" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\dbスタッフ.resx としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="db担当者.resx" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\db担当者.resx としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="db顧客.resx" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\db顧客.resx としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="My Project\Resources.resx" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\My Project\Resources.resx としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="業務日程表.resx" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\業務日程表.resx としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="初期画面.resx" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\初期画面.resx としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="営業登録.resx" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\営業登録.resx としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="営業受注.resx" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\営業受注.resx としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="営業登録新規.resx" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\営業登録新規.resx としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="営業見積.resx" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\営業見積.resx としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="業務詳細.resx" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\業務詳細.resx としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="業務発注.resx" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\業務発注.resx としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="総務請求書発行入金管理.resx" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\総務請求書発行入金管理.resx としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="総務支払.resx" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\総務支払.resx としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="費用支払管理.resx" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\費用支払管理.resx としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="費用支払表.resx" Description="ファイルは正常に C:\システム開発\スリーエス\システム\Backup\費用支払表.resx としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="スリーエス.vbproj" Description="プロジェクトは正常に変換されました。">
+</Event><Event ErrorLevel="3" Project="スリーエス" Source="スリーエス.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="" Source="スリーエス.sln" Description="ソリューションは正常に変換されました">
+</Event><Event ErrorLevel="3" Project="" Source="スリーエス.sln" Description="Converted">
+</Event><Event ErrorLevel="0" Project="スリーエス" Source="スリーエス.vbproj" Description="スキャンが完了しました: プロジェクト ファイルにアップグレードは必要ありません。">
+</Event></UpgradeLog>

@@ -1,0 +1,6 @@
+C:\Users\天放\Desktop\Documents\Visual Studio 2008\Projects\事務処理システム\事務処理システム\obj\Debug\事務処理システム.exe
+C:\Users\天放\Desktop\Documents\Visual Studio 2008\Projects\事務処理システム\事務処理システム\obj\Debug\事務処理システム.xml
+C:\Users\天放\Desktop\Documents\Visual Studio 2008\Projects\事務処理システム\事務処理システム\obj\Debug\事務処理システム.pdb
+C:\大正製薬事務処理システム\事務処理システム\obj\Debug\事務処理システム.exe
+C:\大正製薬事務処理システム\事務処理システム\obj\Debug\事務処理システム.xml
+C:\大正製薬事務処理システム\事務処理システム\obj\Debug\事務処理システム.pdb

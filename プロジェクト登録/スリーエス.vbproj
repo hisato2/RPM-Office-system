@@ -1,0 +1,414 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{38135CAF-CD41-41F9-ACD3-343C5EBACF29}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>事務処理システム.My.MyApplication</StartupObject>
+    <RootNamespace>事務処理システム</RootNamespace>
+    <AssemblyName>プロジェクト保守</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionCompare>Binary</OptionCompare>
+    <OptionStrict>Off</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <ApplicationIcon>rpm.ico</ApplicationIcon>
+    <SignManifests>true</SignManifests>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <TargetFrameworkProfile />
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>プロジェクト保守.xml</DocumentationFile>
+    <NoWarn>42353,42354,42355</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>プロジェクト保守.xml</DocumentationFile>
+    <NoWarn>42353,42354,42355</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Common.vb" />
+    <Compile Include="db営業管理.designer.vb">
+      <DependentUpon>db営業管理.vb</DependentUpon>
+    </Compile>
+    <Compile Include="db営業管理.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="db業務管理.Designer.vb">
+      <DependentUpon>db業務管理.vb</DependentUpon>
+    </Compile>
+    <Compile Include="db業務管理.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="db見積明細.designer.vb">
+      <DependentUpon>db見積明細.vb</DependentUpon>
+    </Compile>
+    <Compile Include="db見積明細.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="db業務明細.Designer.vb">
+      <DependentUpon>db業務明細.vb</DependentUpon>
+    </Compile>
+    <Compile Include="db業務明細.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="db費用算出一覧表.designer.vb">
+      <DependentUpon>db費用算出一覧表.vb</DependentUpon>
+    </Compile>
+    <Compile Include="db費用算出一覧表.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Excel\Border.vb" />
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="原価一覧表.Designer.vb">
+      <DependentUpon>原価一覧表.vb</DependentUpon>
+    </Compile>
+    <Compile Include="原価一覧表.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="営業プロジェクト管理表.Designer.vb">
+      <DependentUpon>営業プロジェクト管理表.vb</DependentUpon>
+    </Compile>
+    <Compile Include="営業プロジェクト管理表.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="総務年間業務計画表.Designer.vb">
+      <DependentUpon>総務年間業務計画表.vb</DependentUpon>
+    </Compile>
+    <Compile Include="総務年間業務計画表.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="db担当者.designer.vb">
+      <DependentUpon>db担当者.vb</DependentUpon>
+    </Compile>
+    <Compile Include="db担当者.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="db顧客.Designer.vb">
+      <DependentUpon>db顧客.vb</DependentUpon>
+    </Compile>
+    <Compile Include="db顧客.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="業務日程表.Designer.vb">
+      <DependentUpon>業務日程表.vb</DependentUpon>
+    </Compile>
+    <Compile Include="業務日程表.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="営業見積.Designer.vb">
+      <DependentUpon>営業見積.vb</DependentUpon>
+    </Compile>
+    <Compile Include="営業見積.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="営業登録新規.Designer.vb">
+      <DependentUpon>営業登録新規.vb</DependentUpon>
+    </Compile>
+    <Compile Include="営業登録新規.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="業務詳細.Designer.vb">
+      <DependentUpon>業務詳細.vb</DependentUpon>
+    </Compile>
+    <Compile Include="業務詳細.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="総務請求書発行入金管理.Designer.vb">
+      <DependentUpon>総務請求書発行入金管理.vb</DependentUpon>
+    </Compile>
+    <Compile Include="総務請求書発行入金管理.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="総務支払.Designer.vb">
+      <DependentUpon>総務支払.vb</DependentUpon>
+    </Compile>
+    <Compile Include="総務支払.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="dbスタッフ.Designer.vb">
+      <DependentUpon>dbスタッフ.vb</DependentUpon>
+    </Compile>
+    <Compile Include="dbスタッフ.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="初期画面.designer.vb">
+      <DependentUpon>初期画面.vb</DependentUpon>
+    </Compile>
+    <Compile Include="初期画面.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="営業登録.Designer.vb">
+      <DependentUpon>営業登録.vb</DependentUpon>
+    </Compile>
+    <Compile Include="営業登録.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="営業受注.Designer.vb">
+      <DependentUpon>営業受注.vb</DependentUpon>
+    </Compile>
+    <Compile Include="営業受注.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="業務発注.Designer.vb">
+      <DependentUpon>業務発注.vb</DependentUpon>
+    </Compile>
+    <Compile Include="業務発注.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="費用支払管理.Designer.vb">
+      <DependentUpon>費用支払管理.vb</DependentUpon>
+    </Compile>
+    <Compile Include="費用支払管理.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="費用支払表.Designer.vb">
+      <DependentUpon>費用支払表.vb</DependentUpon>
+    </Compile>
+    <Compile Include="費用支払表.vb">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="db営業管理.resx">
+      <DependentUpon>db営業管理.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="db業務明細.resx">
+      <DependentUpon>db業務明細.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="db業務管理.resx">
+      <DependentUpon>db業務管理.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="db見積明細.resx">
+      <DependentUpon>db見積明細.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="db費用算出一覧表.resx">
+      <DependentUpon>db費用算出一覧表.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="原価一覧表.resx">
+      <DependentUpon>原価一覧表.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="営業プロジェクト管理表.resx">
+      <DependentUpon>営業プロジェクト管理表.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="総務年間業務計画表.resx">
+      <DependentUpon>総務年間業務計画表.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="dbスタッフ.resx">
+      <DependentUpon>dbスタッフ.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="db担当者.resx">
+      <DependentUpon>db担当者.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="db顧客.resx">
+      <DependentUpon>db顧客.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="業務日程表.resx">
+      <DependentUpon>業務日程表.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="初期画面.resx">
+      <DependentUpon>初期画面.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="営業登録.resx">
+      <DependentUpon>営業登録.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="営業受注.resx">
+      <DependentUpon>営業受注.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="営業登録新規.resx">
+      <DependentUpon>営業登録新規.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="営業見積.resx">
+      <DependentUpon>営業見積.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="業務詳細.resx">
+      <DependentUpon>業務詳細.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="業務発注.resx">
+      <DependentUpon>業務発注.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="総務請求書発行入金管理.resx">
+      <DependentUpon>総務請求書発行入金管理.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="総務支払.resx">
+      <DependentUpon>総務支払.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="費用支払管理.resx">
+      <DependentUpon>費用支払管理.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="費用支払表.resx">
+      <DependentUpon>費用支払表.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="事務処理システム.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ClassDiagram2.cd" />
+    <None Include="ClassDiagram3.cd" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="RPM.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.2.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 2.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows インストーラ 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="rpm.ico" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
